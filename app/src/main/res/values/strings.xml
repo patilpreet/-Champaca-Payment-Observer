@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Champaca Observer</string>
+    <string name="title">Champaca Payment Observer</string>
+    <string name="subtitle">Reads FamPay / bank SMS and confirms UPI payments with the Champaca backend.</string>
+    <string name="endpoint_hint">https://your-backend.example.com/api/orders/observe-payment</string>
+    <string name="endpoint_label">Backend endpoint URL</string>
+    <string name="secret_label">Observer secret (OBSERVER_SECRET)</string>
+    <string name="enable_label">Observe incoming SMS</string>
+    <string name="save">Save settings</string>
+    <string name="refresh">Refresh log</string>
+    <string name="grant">Grant SMS permission</string>
+    <string name="log_title">Recent activity</string>
+    <string name="saved">Settings saved</string>
+    <string name="invalid_url">Endpoint must start with http:// or https://</string>
+    <string name="missing_secret">Observer secret cannot be empty</string>
+    <string name="permission_ok">SMS permission granted</string>
+    <string name="permission_denied">SMS permission denied — the app can\'t observe payments</string>
+</resources>
